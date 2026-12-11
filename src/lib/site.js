@@ -11,7 +11,7 @@ export const site = {
   phone: { display: '+44 (0) 7814483083', href: 'tel:+447814483083' },
   location: 'United Kingdom · Remote',
   availability: 'Available for new projects',
-  cvUrl: '/godwin-cv.pdf',
+  cvUrl: '/cv',
   hireLine: 'Available now — 8–12 hrs/week, remote · $65–$150/hr · UK, USA, Canada & Nigeria',
   // Defaults only — the live list is managed in Admin → Settings → Social links.
   socials: [
