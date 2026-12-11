@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Github } from 'lucide-react';
 import { getAdjacentProject, getProjectBySlug, getProjects } from '@/lib/content';
 import { ButtonLink } from '@/components/ui/button';
 import { Markdown } from '@/components/ui/markdown';
-import { ProjectImage, ResultList } from '@/components/site/blocks';
+import { ProjectImage } from '@/components/site/blocks';
 
 export const revalidate = 3600;
 
@@ -95,20 +95,6 @@ export default async function CaseStudyPage({ params }) {
           />
         </div>
       </div>
-
-      {/* 3. Results strip — the first thing a buyer sees after the image */}
-      {results.length > 0 && (
-        <div className="container mt-8 sm:mt-12">
-          <h2 className="sr-only">Results</h2>
-          <ResultList
-            results={results}
-            size="lg"
-            className={`grid grid-cols-2 gap-x-6 gap-y-8 rounded-2xl bg-subtle px-6 py-7 sm:px-8 ${
-              results.length >= 3 ? 'lg:grid-cols-4' : ''
-            } ${results.length === 3 ? 'sm:grid-cols-3' : ''}`}
-          />
-        </div>
-      )}
 
       <div className="container py-10 sm:py-16">
         {/* 4. The problem */}

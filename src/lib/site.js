@@ -1,8 +1,8 @@
 // Single source of truth for identity, contact details and navigation.
 
 export const site = {
-  name: 'Godwin',
-  fullName: 'Godwin',
+  name: 'Godwin Babudoh',
+  fullName: 'Godwin Babudoh',
   role: 'Full-Stack Engineer & Solution Architect',
   tagline:
     'I design and build scalable web, mobile and commerce platforms — pairing deep full-stack engineering with an AI-native workflow to ship faster without cutting corners.',
@@ -11,6 +11,8 @@ export const site = {
   phone: { display: '+44 (0) 7814483083', href: 'tel:+447814483083' },
   location: 'United Kingdom · Remote',
   availability: 'Available for new projects',
+  cvUrl: '/godwin-cv.pdf',
+  hireLine: 'Available now — 8–12 hrs/week, remote · $65–$150/hr · UK, USA, Canada & Nigeria',
   // Defaults only — the live list is managed in Admin → Settings → Social links.
   socials: [
     { platform: 'github', url: 'https://github.com/gbabudoh', visible: true },

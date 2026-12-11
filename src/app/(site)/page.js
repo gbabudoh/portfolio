@@ -30,7 +30,18 @@ export default function HomePage() {
               <span className="text-muted">from architecture to launch.</span>
             </h1>
 
-            <p className="max-w-2xl text-pretty text-lg text-muted sm:text-xl">{site.tagline}</p>
+            <div className="max-w-2xl space-y-3">
+              <p className="text-pretty text-lg font-semibold text-foreground sm:text-xl">
+                I build complete products, from architecture to launch.
+              </p>
+              <p className="text-pretty text-base text-muted sm:text-lg">
+                Senior Full-Stack Engineer &amp; Solution Architect. Marketplaces, SaaS and AI platforms — payments,
+                database, infrastructure and deployment included, not just the frontend.
+              </p>
+              <p className="text-sm font-medium text-foreground sm:text-base">
+                Available now — 8–12 hrs/week, remote · $65–$150/hr
+              </p>
+            </div>
 
             <div className="flex flex-col gap-3 sm:flex-row">
               <ButtonLink href="/work" size="lg">

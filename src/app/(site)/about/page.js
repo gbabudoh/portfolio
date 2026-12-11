@@ -1,5 +1,5 @@
-import { ArrowRight, Compass, Layers, Sparkles } from 'lucide-react';
-import { getAbout, getSkillGroups, getStats } from '@/lib/content';
+import { ArrowRight, Compass, Download, Layers, Sparkles } from 'lucide-react';
+import { getAbout, getProjects, getSkillGroups, getStats } from '@/lib/content';
 import { site } from '@/lib/site';
 import { cn } from '@/lib/cn';
 import { ButtonLink } from '@/components/ui/button';
@@ -23,7 +23,7 @@ const PILLAR_META = {
     eyebrow: 'Track Record',
     icon: Layers,
     accent: 'text-indigo-600 dark:text-indigo-400 bg-indigo-500/10 border-indigo-500/20',
-    tags: ['6+ Years Shipped', 'Full-Cycle Ownership', 'High-Uptime Systems'],
+    tags: ['20+ Years', 'Full-Cycle Ownership', 'High-Uptime Systems'],
   },
   specialization: {
     index: '02',
@@ -48,9 +48,11 @@ export default function AboutPage() {
 
   // Only verifiable proof points; vanity metrics are intentionally excluded.
   const statByKey = Object.fromEntries(stats.map((s) => [s.key, s.value]));
+  // Project count is live: it reflects the projects published in the admin.
+  const publishedCount = getProjects().length;
   const proof = [
     statByKey.years_experience && `${statByKey.years_experience} yrs`,
-    statByKey.production_projects && `${statByKey.production_projects} projects shipped`,
+    publishedCount > 0 && `${publishedCount}+ projects shipped`,
   ].filter(Boolean);
 
   const story = STORY_SECTIONS.map((key) => about[key]).filter(Boolean);
@@ -119,7 +121,12 @@ export default function AboutPage() {
           <ButtonLink href="/work" size="md" variant="secondary" className="w-full sm:w-auto">
             See projects
           </ButtonLink>
+          <ButtonLink href={site.cvUrl} external size="md" variant="secondary" className="w-full sm:w-auto">
+            <Download />
+            Download CV
+          </ButtonLink>
         </div>
+        <p className="text-sm font-medium text-muted">{site.hireLine}</p>
       </PageHeader>
 
       {/* What I bring — three pillars as a scannable card grid */}

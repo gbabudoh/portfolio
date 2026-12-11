@@ -165,7 +165,6 @@ export function validateProject(input) {
     const proof = 'Required to publish — save as a draft until it’s ready';
     if (!data.description) errors.description = errors.description || proof;
     if (!data.problem) errors.problem = errors.problem || proof;
-    if (data.results.length === 0) errors.results = errors.results || 'Add at least one result to publish';
   }
 
   if (Object.keys(errors).length) return { errors };
@@ -184,6 +183,5 @@ export function missingProof(row) {
   const missing = [];
   if (!String(row.description || '').trim()) missing.push('headline');
   if (!String(row.problem || '').trim()) missing.push('problem');
-  if (parseResults(row.results).length === 0) missing.push('results');
   return missing;
 }

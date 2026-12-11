@@ -75,6 +75,9 @@ export function EngineerSnapshot() {
     'PostgreSQL',
     'React Native',
     'Docker / Cloud',
+    'Stripe / Stripe Connect',
+    'Python / FastAPI',
+    'Prisma',
   ];
 
   return (

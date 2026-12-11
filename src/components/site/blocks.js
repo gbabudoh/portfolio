@@ -140,13 +140,6 @@ export function ProjectCard({ project, priority = false }) {
         </h3>
         {project.headline && <p className="line-clamp-2 text-sm text-muted">{project.headline}</p>}
 
-        {project.results.length > 0 && (
-          <ResultList
-            results={project.results.slice(0, 2)}
-            className="grid grid-cols-2 gap-4 border-y border-border/70 py-3.5"
-          />
-        )}
-
         {project.stack.length > 0 && (
           <ul className="mt-auto flex flex-wrap gap-1.5 pt-1" aria-label="Technologies">
             {project.stack.slice(0, CARD_STACK_LIMIT).map((tech) => (

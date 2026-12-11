@@ -78,19 +78,17 @@ export function SiteHeader({ hasCv = false }) {
 
         <div className="flex items-center gap-1">
           <ThemeToggle />
-          {hasCv && (
-            <ButtonLink
-              href="/cv"
-              external
-              variant="secondary"
-              size="sm"
-              className="ml-2 hidden md:inline-flex"
-              aria-label="Download CV (PDF, opens in a new tab)"
-            >
-              <Download />
-              CV
-            </ButtonLink>
-          )}
+          <ButtonLink
+            href={site.cvUrl}
+            external
+            variant="secondary"
+            size="sm"
+            className="ml-2 hidden md:inline-flex"
+            aria-label="Download CV (PDF, opens in a new tab)"
+          >
+            <Download />
+            CV
+          </ButtonLink>
           <ButtonLink href="/contact" size="sm" className="ml-2 hidden md:inline-flex">
             Let&apos;s talk
           </ButtonLink>
